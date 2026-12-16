@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you reference or build upon the Business Impact Governance Framework (BIGF), please cite it using the metadata below."
+type: software
+title: "Business Impact Governance Framework (BIGF) v3.0: Bounded Multi-Agent Delegation, Atomic Sub-Quota Carving, and Deterministic Runtime Enforcement"
+version: 3.0.0
+date-released: 2026-12-15
+doi: 10.5281/zenodo.25234440
+url: "https://bigf-spec.org/"
+repository-code: "https://github.com/ErkkiLaine/bigf-framework"
+authors:
+  - family-names: "Laine"
+    given-names: "Erkki"
+    orcid: "https://orcid.org/0009-0007-4605-2737"
+keywords:
+  - "AI Governance"
+  - "Agentic AI"
+  - "Operational Resilience"
+  - "Policy-as-Code"
+  - "Open Policy Agent"
+  - "Rego"
+  - "DORA"
+  - "NIS2"
+  - "EU AI Act"
+  - "Deterministic Gate"
+license: CC-BY-NC-4.0
