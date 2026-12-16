@@ -1,18 +1,13 @@
-Business Impact Governance Framework (BIGF) v3.0 — Dual Licensing Notice
+Business Impact Governance Framework (BIGF) v3.0 — License Notice
 
 Copyright (c) 2026 Erkki Laine (ORCID: 0009-0007-4605-2737)
 
-This repository is dual-licensed according to artifact type:
+This work is licensed under the Creative Commons Attribution-NonCommercial 4.0 International License (CC BY-NC 4.0).
 
-1. SPECIFICATIONS, DOCUMENTATION & SCHEMAS (under /spec, README.md, and architectural documentation):
-   Licensed under the Creative Commons Attribution-NonCommercial 4.0 International License (CC BY-NC 4.0).
-   You may share and adapt the specification for non-commercial research, evaluation, and internal educational purposes with proper attribution to Erkki Laine and the canonical Zenodo DOI (10.5281/zenodo.25234440).
-   Full license text: see LICENSE-SPEC-CC-BY-NC or https://creativecommons.org/licenses/by-nc/4.0/
+You are free to share and adapt the material for non-commercial research, evaluation, and educational purposes, provided you give appropriate credit to Erkki Laine and cite the canonical Zenodo DOI (10.5281/zenodo.25234440).
 
-2. SOFTWARE, COMPILER STUDIO, REGO POLICIES & TEST VECTORS (under /gate, /studio, and executable tooling):
-   Licensed under the GNU Affero General Public License v3.0 (AGPL-3.0), strictly for non-commercial, research, and evaluation use, or subject to AGPL-3.0 network-copyleft terms.
-   Full license text: see LICENSE-CODE-AGPL-3.0 or https://www.gnu.org/licenses/agpl-3.0.txt
+Full license text: https://creativecommons.org/licenses/by-nc/4.0/legalcode.txt
 
-3. COMMERCIAL LICENSING & ENTERPRISE DEPLOYMENT:
-   Commercial production deployment, proprietary integration, or commercial redistribution of BIGF specifications, policies, or tooling requires a separate commercial license from the author.
-   Contact: https://www.linkedin.com/in/erkki-laine/ or via https://bigf-spec.org/
+Commercial Licensing:
+Commercial production deployment, proprietary integration, or commercial distribution requires a separate license from the author.
+Contact: https://www.linkedin.com/in/erkki-laine/ or https://bigf-spec.org/
